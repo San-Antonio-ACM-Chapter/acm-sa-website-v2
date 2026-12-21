@@ -4,7 +4,7 @@ Describe the change in 1-3 sentences.
 
 ## What Changed
 
-- 
+-
 
 ## Screenshots / Recording
 
@@ -16,7 +16,7 @@ Attach before/after screenshots or a short recording for any visible UI change.
 2. Run `npm run dev`
 3. Verify:
 
-- 
+-
 
 ## Checklist
 

@@ -74,16 +74,19 @@ npm run format       # Format code with Biome
 ## Troubleshooting
 
 ### Port 3000 already in use
+
 Stop any local Next.js dev servers running outside the container.
 
 ### Changes not reflecting
+
 Ensure volume mounts are working correctly. Restart the container if needed.
 
 ### node_modules issues
+
 Delete the local `node_modules` folder and rebuild the container:
+
 ```bash
 rm -rf node_modules
 docker-compose down -v
 docker-compose up --build
 ```
-

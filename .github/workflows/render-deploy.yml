@@ -111,7 +111,7 @@ jobs:
       - name: Send failure notification
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          DISCORD_ROLE_ID: '1485499573056049233'
+          DISCORD_ROLE_ID: "1485499573056049233"
           REPOSITORY: ${{ github.repository }}
           REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
