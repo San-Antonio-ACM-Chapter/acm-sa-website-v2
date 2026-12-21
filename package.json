@@ -7,6 +7,7 @@
     "dev:webpack": "NODE_OPTIONS=--max-old-space-size=4096 next dev --no-turbopack",
     "build": "next build",
     "start": "next start",
+    "storybook": "storybook dev -p 6006",
     "lint": "biome check",
     "format": "biome format --write",
     "test": "jest",
@@ -20,6 +21,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
+    "@storybook/nextjs-vite": "^11.0.7",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
@@ -29,6 +31,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
+    "storybook": "^11.0.7",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }
