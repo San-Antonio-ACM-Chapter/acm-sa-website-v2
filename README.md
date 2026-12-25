@@ -34,16 +34,21 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Available Scripts
 
-| Command                 | Description                                          |
-| ----------------------- | ---------------------------------------------------- |
-| `npm run dev`           | Start the Next.js development server with hot reload |
-| `npm run build`         | Build the production application                     |
-| `npm run start`         | Start the production server                          |
-| `npm run lint`          | Run Biome linter to check code quality               |
-| `npm run format`        | Format code with Biome (auto-fix)                    |
-| `npm test`              | Run Jest tests once                                  |
-| `npm run test:watch`    | Run Jest tests in watch mode                         |
-| `npm run test:coverage` | Run Jest tests with coverage report                  |
+| Command                 | Description                                                       |
+| ----------------------- | ----------------------------------------------------------------- |
+| `npm run dev`           | Start the Next.js development server with hot reload              |
+| `npm run storybook`     | Start Storybook on [http://localhost:6006](http://localhost:6006) |
+| `npm run build`         | Build the production application                                  |
+| `npm run start`         | Start the production server                                       |
+| `npm run lint`          | Run Biome linter to check code quality                            |
+| `npm run format`        | Format code with Biome (auto-fix)                                 |
+| `npm test`              | Run Jest tests once                                               |
+| `npm run test:watch`    | Run Jest tests in watch mode                                      |
+| `npm run test:coverage` | Run Jest tests with coverage report                               |
+
+### Storybook
+
+Run `npm run storybook` to start Storybook. Its configuration is in `.storybook/`; it loads the app's global styles and serves assets from `public/`. Component styles can use CSS Modules as usual. Add stories under `src/` using the `*.stories.tsx` naming pattern when ready.
 
 ### Additional Biome Commands
 
