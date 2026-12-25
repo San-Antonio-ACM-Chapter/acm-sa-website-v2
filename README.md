@@ -34,17 +34,17 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Available Scripts
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start the Next.js development server with hot reload |
-| `npm run storybook` | Start Storybook on [http://localhost:6006](http://localhost:6006) |
-| `npm run build` | Build the production application |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run Biome linter to check code quality |
-| `npm run format` | Format code with Biome (auto-fix) |
-| `npm test` | Run Jest tests once |
-| `npm run test:watch` | Run Jest tests in watch mode |
-| `npm run test:coverage` | Run Jest tests with coverage report |
+| Command                 | Description                                                       |
+| ----------------------- | ----------------------------------------------------------------- |
+| `npm run dev`           | Start the Next.js development server with hot reload              |
+| `npm run storybook`     | Start Storybook on [http://localhost:6006](http://localhost:6006) |
+| `npm run build`         | Build the production application                                  |
+| `npm run start`         | Start the production server                                       |
+| `npm run lint`          | Run Biome linter to check code quality                            |
+| `npm run format`        | Format code with Biome (auto-fix)                                 |
+| `npm test`              | Run Jest tests once                                               |
+| `npm run test:watch`    | Run Jest tests in watch mode                                      |
+| `npm run test:coverage` | Run Jest tests with coverage report                               |
 
 ### Storybook
 
