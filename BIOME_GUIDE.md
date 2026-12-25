@@ -24,18 +24,21 @@ npm test          # Run tests
 ## What Biome Does
 
 ### Formatting ✅
+
 - Consistent indentation (2 spaces)
 - Semicolons, quotes, trailing commas
 - Line wrapping
 - **25-100x faster than Prettier**
 
 ### Linting ✅
+
 - Catches bugs before runtime
 - Enforces best practices
 - React & Next.js specific rules
 - Accessibility checks
 
 ### Import Organization ✅
+
 - Alphabetically sorted
 - Removes unused imports
 - Groups by type (external, internal, relative)
@@ -43,6 +46,7 @@ npm test          # Run tests
 ## Configuration
 
 Your config is in `biome.json` and already optimized for:
+
 - ✅ Next.js
 - ✅ React
 - ✅ TypeScript
@@ -51,11 +55,13 @@ Your config is in `biome.json` and already optimized for:
 ## IDE Integration
 
 ### WebStorm/IntelliJ
+
 1. Settings → Languages & Frameworks → JavaScript → Biome
 2. Enable "Run on save"
 3. Enable "Run on Reformat Code"
 
 ### VS Code
+
 ```bash
 code --install-extension biomejs.biome
 ```
@@ -63,6 +69,7 @@ code --install-extension biomejs.biome
 ## Why No Prettier?
 
 Biome replaces:
+
 - ❌ Prettier (formatting)
 - ❌ ESLint (linting)
 - ❌ eslint-config-prettier (conflict resolution)
@@ -75,4 +82,3 @@ Biome replaces:
 - [Biome Docs](https://biomejs.dev)
 - [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=biomejs.biome)
 - [IntelliJ Plugin](https://plugins.jetbrains.com/plugin/22761-biome)
-

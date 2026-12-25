@@ -34,16 +34,16 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ## Available Scripts
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start the Next.js development server with hot reload |
-| `npm run build` | Build the production application |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run Biome linter to check code quality |
-| `npm run format` | Format code with Biome (auto-fix) |
-| `npm test` | Run Jest tests once |
-| `npm run test:watch` | Run Jest tests in watch mode |
-| `npm run test:coverage` | Run Jest tests with coverage report |
+| Command                 | Description                                          |
+| ----------------------- | ---------------------------------------------------- |
+| `npm run dev`           | Start the Next.js development server with hot reload |
+| `npm run build`         | Build the production application                     |
+| `npm run start`         | Start the production server                          |
+| `npm run lint`          | Run Biome linter to check code quality               |
+| `npm run format`        | Format code with Biome (auto-fix)                    |
+| `npm test`              | Run Jest tests once                                  |
+| `npm run test:watch`    | Run Jest tests in watch mode                         |
+| `npm run test:coverage` | Run Jest tests with coverage report                  |
 
 ### Additional Biome Commands
 
@@ -146,6 +146,7 @@ npm test          # Run tests
 ### IDE Integration
 
 Biome integrates with all major IDEs:
+
 - **VS Code**: Install the Biome extension
 - **WebStorm/IntelliJ**: Built-in support via Biome plugin
 - **Format on Save**: Enabled in dev container automatically
